@@ -1,6 +1,7 @@
 
 import java.util.*;
 import java.util.stream.*;
+import java.util.function.*;
 
 class Main {
     public static void main(String[] args) {
