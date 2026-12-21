@@ -28,7 +28,7 @@ class Main {
         
         // System.out.println(ans);
 
-        // Print highest a frequent number
+        // Print highest  frequency number
         // Optional<Integer> ans = ls.stream().collect(Collectors.groupingBy(Function.identity(),Collectors.counting()))
         //     .entrySet()
         //     .stream()
