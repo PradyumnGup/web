@@ -21,5 +21,10 @@ class Main {
         
         // System.out.println(ans.get(true));
         // System.out.println(ans.get(false));
+
+        // create a freq map
+        // Map<Integer,Long> ans = ls.stream()            .collect(Collectors.groupingBy(Function.identity(),Collectors.counting()));
+        
+        // System.out.println(ans);
     }
 }
