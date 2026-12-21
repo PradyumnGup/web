@@ -23,8 +23,18 @@ class Main {
         // System.out.println(ans.get(false));
 
         // create a freq map
-        // Map<Integer,Long> ans = ls.stream()            .collect(Collectors.groupingBy(Function.identity(),Collectors.counting()));
+        // Map<Integer,Long> ans = ls.stream().collect(Collectors.groupingBy(Function.identity(),Collectors.counting()));
         
         // System.out.println(ans);
+
+        // Print highest a frequent number
+        // Optional<Integer> ans = ls.stream().collect(Collectors.groupingBy(Function.identity(),Collectors.counting()))
+        //     .entrySet()
+        //     .stream()
+        //     .sorted(Map.Entry.<Integer,Long>comparingByValue().reversed())
+        //     .findFirst()//Gives first entry with largest freq of map
+        //     .map(Map.Entry :: getKey);//enters its 1 entry and gives key of it
+        
+        // System.out.println(ans.orElse(null));
     }
 }
